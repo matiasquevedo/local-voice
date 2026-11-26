@@ -7,7 +7,7 @@ services:
       VOZ_SALIDA: /salida
       OMP_NUM_THREADS: "2"
     volumes:
-      - voz-models:/models:ro
+      - voz-models:/models
       - voz-salida:/salida
     ports:
       - "8090:8090"
